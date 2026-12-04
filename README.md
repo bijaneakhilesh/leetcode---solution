@@ -168,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/bijaneakhilesh/leetcode---solution/tree/master/0005-longest-palindromic-substring) |
 | [0012-integer-to-roman](https://github.com/bijaneakhilesh/leetcode---solution/tree/master/0012-integer-to-roman) |
+| [0038-count-and-say](https://github.com/bijaneakhilesh/leetcode---solution/tree/master/0038-count-and-say) |
 | [0097-interleaving-string](https://github.com/bijaneakhilesh/leetcode---solution/tree/master/0097-interleaving-string) |
 | [0131-palindrome-partitioning](https://github.com/bijaneakhilesh/leetcode---solution/tree/master/0131-palindrome-partitioning) |
 | [0208-implement-trie-prefix-tree](https://github.com/bijaneakhilesh/leetcode---solution/tree/master/0208-implement-trie-prefix-tree) |
