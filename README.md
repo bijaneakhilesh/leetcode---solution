@@ -327,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0210-course-schedule-ii](https://github.com/bijaneakhilesh/leetcode---solution/tree/master/0210-course-schedule-ii) |
+| [1791-find-center-of-star-graph](https://github.com/bijaneakhilesh/leetcode---solution/tree/master/1791-find-center-of-star-graph) |
 | [3310-remove-methods-from-project](https://github.com/bijaneakhilesh/leetcode---solution/tree/master/3310-remove-methods-from-project) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/bijaneakhilesh/leetcode---solution/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Enumeration
